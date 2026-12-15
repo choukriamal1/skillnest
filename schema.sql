@@ -1,0 +1,20 @@
+DROP DATABASE IF EXISTS skillnest;
+CREATE DATABASE skillnest CHARACTER SET utf8mb4;
+USE skillnest;--entrer 
+
+CREATE TABLE categorie (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nom VARCHAR(100) NOT NULL UNIQUE, 
+    description TEXT,
+    creadted DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE cour (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nom VARCHAR(100) NOT NULL UNIQUE,
+    descreptin TEXT,
+    prix INT ,
+    creadted DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    categories_id INT 
+    FOREIGN KEY 
+)
