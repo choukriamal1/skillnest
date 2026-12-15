@@ -25,3 +25,8 @@ CREATE TABLE courses (
     categories_id INT NOT NULL,
     FOREIGN KEY (categories_id) REFERENCES categories(id) ON DELETE RESTRICT ON UPDATE CASCADE
 );
+
+    SHOW TABLES;
+    DESCRIBE courses;
+    INSERT INTO categories (nom, description_categorie) VALUES (amal1, descreption1);
+    constraint check_nbr CHECK (nbr < =15)
