@@ -26,6 +26,6 @@ CREATE TABLE courses (
     FOREIGN KEY (categories_id) REFERENCES categories(id) ON DELETE RESTRICT ON UPDATE CASCADE
 );
 
-    -- SHOW TABLES;
-    -- DESCRIBE courses;
-    --Une catégorie peut contenir plusieurs cours. Un cours appartient à une seule catégorie.
+    SHOW TABLES;
+    DESCRIBE courses;
+    -- Une catégorie peut contenir plusieurs cours. Un cours appartient à une seule catégorie.
