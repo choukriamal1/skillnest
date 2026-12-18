@@ -45,7 +45,7 @@ INSERT INTO courses (titre, description_cour, formateur, niveau, language_cour, 
 ('Social Media Marketing', 'Gérer les réseaux sociaux pour une marque.', 'Yassine Boulah', 'debutant', 'en', 8, 140.00, 4.2, 80, 'publie', '2026-04-15', 6),
 ('Content Marketing', 'Créer une stratégie de contenu digital.', 'Yassine Boulah', 'avance', 'fr', 15, 220.00, NULL, 0, 'publie', '2026-06-15', 6);
 
--- SELECT COUNT (*) AS nbr_categories FROM categories;
--- SELECT COUNT (*) AS nbr_courses FROM courses;
--- SELECT * FROM courses;
--- SELECT * FROM categories;
+SELECT COUNT (*) AS nbr_categories FROM categories;
+SELECT COUNT (*) AS nbr_courses FROM courses;
+SELECT * FROM courses;
+SELECT * FROM categories;
