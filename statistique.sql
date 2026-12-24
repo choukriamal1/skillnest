@@ -73,5 +73,6 @@ SELECT formateur, COUNT(*) AS nbr_marche FROM courses WHERE etat='publie' GROUP 
 -- | Amine Berrada  |          2 |
 -- | Imane Tazi     |          2 |
 -- | Yassine Boulah |          2 |
--- +----------------+------------+
+-- +----------------+-----------
+
 

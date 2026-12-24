@@ -6,7 +6,7 @@ INSERT INTO categories (nom, description_categorie) VALUES
 ('Base de données', 'Gestion et manipulation des bases de données'),
 ('Cybersécurité', 'Protection des systèmes et des données'),
 ('Intelligence artificielle', 'Découverte d intelligence artificielle'),
-('Marketing digital', 'Stratégies de marketing sur Internet');
+('Marketing digital', 'Stratégies de marketing sur Internet'); 
 
 INSERT INTO courses (titre, description_cour, formateur, niveau, language_cour, duree_en_heures, prix, note, nbr_inscrit, etat, date_pub, categories_id) VALUES
 
