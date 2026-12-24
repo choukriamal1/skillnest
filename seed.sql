@@ -45,7 +45,92 @@ INSERT INTO courses (titre, description_cour, formateur, niveau, language_cour, 
 ('Social Media Marketing', 'Gérer les réseaux sociaux pour une marque.', 'Yassine Boulah', 'debutant', 'en', 8, 140.00, 4.2, 80, 'publie', '2026-04-15', 6),
 ('Content Marketing', 'Créer une stratégie de contenu digital.', 'Yassine Boulah', 'avance', 'fr', 15, 220.00, NULL, 0, 'publie', '2026-06-15', 6);
 
-SELECT COUNT (*) AS nbr_categories FROM categories;
-SELECT COUNT (*) AS nbr_courses FROM courses;
+SELECT COUNT(*) AS nbr_categories FROM categories;
+SELECT COUNT(*) AS nbr_courses FROM courses;
 SELECT * FROM courses;
 SELECT * FROM categories;
+
+
+INSERT INTO users (nom, email, mot_de_passe, roles) VALUES
+('Admin SkillNest', 'admin@skillnest.com', 'COLLER_HASH_ICI', 'admin'),
+
+('Amine', 'amine@gmail.com', 'COLLER_HASH_ICI', 'apprenant'),
+('Sara', 'sara@gmail.com', 'COLLER_HASH_ICI', 'apprenant'),
+('Youssef', 'youssef@gmail.com', 'COLLER_HASH_ICI', 'apprenant'),
+('Salma', 'salma@gmail.com', 'COLLER_HASH_ICI', 'apprenant'),
+('Omar', 'omar@gmail.com', 'COLLER_HASH_ICI', 'apprenant'),
+('Aya', 'aya@gmail.com', 'COLLER_HASH_ICI', 'apprenant'),
+('Mehdi', 'mehdi@gmail.com', 'COLLER_HASH_ICI', 'apprenant'),
+('Nour', 'nour@gmail.com', 'COLLER_HASH_ICI', 'apprenant');
+
+
+INSERT INTO lessons (titre, position, duree_min, course_id) VALUES
+
+-- Cours 1
+('Introduction', 1, 15, 1),
+('Les bases', 2, 25, 1),
+('Exercices pratiques', 3, 30, 1),
+
+-- Cours 2
+('Présentation', 1, 10, 2),
+('Les fondamentaux', 2, 20, 2),
+('Application pratique', 3, 35, 2),
+
+-- Cours 3
+('Découverte', 1, 15, 3),
+('Concepts principaux', 2, 30, 3),
+('Projet pratique', 3, 40, 3),
+
+-- Cours 4
+('Introduction', 1, 20, 4),
+('Apprentissage', 2, 25, 4),
+('Mise en pratique', 3, 35, 4),
+
+-- Cours 5
+('Premiers pas', 1, 15, 5),
+('Approfondissement', 2, 30, 5),
+('Exercices', 3, 45, 5),
+
+-- Cours 6
+('Présentation générale', 1, 10, 6),
+('Partie avancée', 2, 25, 6),
+('Projet final', 3, 50, 6);
+
+
+INSERT INTO enrollments (user_id, course_id, progression) VALUES
+
+(2, 1, 20),
+(2, 2, 50),
+(2, 3, 0),
+
+(3, 1, 100),
+(3, 2, 30),
+
+(4, 2, 70),
+(4, 3, 40),
+(4, 4, 0),
+
+(5, 1, 60),
+(5, 4, 80),
+
+(6, 2, 100),
+(6, 5, 25),
+
+(7, 3, 50),
+(7, 5, 90),
+
+(8, 1, 10),
+(8, 4, 30),
+(8, 6, 0),
+
+(9, 5, 60),
+(9, 6, 100);
+
+
+
+INSERT INTO enrollments (user_id, course_id, progression) VALUES (2, 1, 50);
+
+INSERT INTO enrollments (user_id, course_id, progression) VALUES (2, 4, 120);
+
+-- ERROR 1062 (23000): Duplicate entry '2-1' for key 'enrollments.user_id'
+-- ERROR 3819 (HY000): Check constraint 'enrollments_chk_1' is violated.
